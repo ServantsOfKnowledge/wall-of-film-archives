@@ -1,1 +1,174 @@
-{}
+{
+"academy": {
+"from": "https://www.academymuseum.org/apple-touch-icon.png",
+"src": "assets/logos/academy.png"
+},
+"acmi": {
+"from": "https://www.acmi.net.au/apple-touch-icon.png",
+"src": "assets/logos/acmi.png"
+},
+"afa": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Asian_Film_Archive_logo.svg/330px-Asian_Film_Archive_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/afa.png"
+},
+"anthology": {
+"from": "https://icons.duckduckgo.com/ip3/anthologyfilmarchives.org.ico",
+"src": "assets/logos/anthology.ico"
+},
+"bfi": {
+"from": "https://icons.duckduckgo.com/ip3/www.bfi.org.uk.ico",
+"src": "assets/logos/bfi.ico"
+},
+"bologna": {
+"from": "https://cinetecadibologna.it/wp-content/uploads/2023/07/Favicon-Cineteca.png",
+"src": "assets/logos/bologna.png"
+},
+"cf": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Cin%C3%A9math%C3%A8que_fran%C3%A7aise_logo.svg/330px-Cin%C3%A9math%C3%A8que_fran%C3%A7aise_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/cf.png"
+},
+"cinemateca-pt": {
+"from": "http://www.cinemateca.pt/favicon.ico",
+"src": "assets/logos/cinemateca-pt.ico"
+},
+"cineteca-mx": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Cineteca_Nacional_logotipo_SVG.svg/330px-Cineteca_Nacional_logotipo_SVG.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/cineteca-mx.png"
+},
+"cq": {
+"from": "https://www.cinematheque.qc.ca/favicon.png",
+"src": "assets/logos/cq.png"
+},
+"csc": {
+"from": "https://www.fondazionecsc.it/wp-content/uploads/2026/02/cropped-logo512-positivo-180x180.png",
+"src": "assets/logos/csc.png"
+},
+"dff": {
+"from": "https://www.dff.film/wp-content/uploads/2018/12/cropped-dff-film-favicon-180x180.jpg",
+"src": "assets/logos/dff.jpg"
+},
+"dfi": {
+"from": "https://www.dfi.dk/themes/custom/p8z_proto/img/favicons/dfidk/favicon.ico",
+"src": "assets/logos/dfi.ico"
+},
+"dk": {
+"from": "https://www.deutsche-kinemathek.de/themes/custom/deutsche_kinemathek/dist/images/favicons/apple-touch-icon.png",
+"src": "assets/logos/dk.png"
+},
+"eastman": {
+"from": "https://icons.duckduckgo.com/ip3/www.eastman.org.ico",
+"src": "assets/logos/eastman.png"
+},
+"eye": {
+"from": "https://www.eyefilm.nl/static/favicon/apple-icon-180x180.png",
+"src": "assets/logos/eye.png"
+},
+"fhf": {
+"from": "https://filmheritagefoundation.co.in/wp-content/themes/filmheritage/assets//img/favicon.png",
+"src": "assets/logos/fhf.png"
+},
+"filmmuseum-muc": {
+"from": "https://www.muenchner-stadtmuseum.de/apple-touch-icon.png",
+"src": "assets/logos/filmmuseum-muc.png"
+},
+"filmoteca-cat": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Filmoteca_de_Catalunya.svg/330px-Filmoteca_de_Catalunya.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/filmoteca-cat.png"
+},
+"filmoteca-es": {
+"from": "https://www.cultura.gob.es/.resources/templating/mcd/img/apple-touch-icon.png",
+"src": "assets/logos/filmoteca-es.png"
+},
+"fina": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Filmoteka_Narodowa_%E2%80%93_Instytut_Audiowizualny.png/330px-Filmoteka_Narodowa_%E2%80%93_Instytut_Audiowizualny.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/fina.png"
+},
+"friuli": {
+"from": "https://cinetecadelfriuli.org/app/uploads/2026/05/cropped-FAVICON-180x180.png",
+"src": "assets/logos/friuli.png"
+},
+"ftii": {
+"from": "https://ftii.ac.in/design/front/assets/images/fav_icon.jpg",
+"src": "assets/logos/ftii.jpg"
+},
+"hfa": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Harvard_Film_Archive_logo.svg/330px-Harvard_Film_Archive_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/hfa.png"
+},
+"hkfa": {
+"from": "https://www.filmarchive.gov.hk/FILM1-theme/images/favicon.ico",
+"src": "assets/logos/hkfa.ico"
+},
+"ifi": {
+"from": "https://ifi.ie/favicon.svg",
+"src": "assets/logos/ifi.svg"
+},
+"ina": {
+"from": "https://www.ina.fr/themes/custom/hub/images/favicons/apple-touch-icon-precomposed-180x180.png",
+"src": "assets/logos/ina.png"
+},
+"jlem": {
+"from": "https://jer-cin.org.il/sites/all/themes/cinemateque/favicon/apple-touch-icon.png",
+"src": "assets/logos/jlem.png"
+},
+"kca": {
+"from": "https://ahimaazprdstorage.blob.core.windows.net/cache/3/b/c/9/8/8/3bc98820509b55104451fb1f0971ee5711461de6.jpg",
+"src": "assets/logos/kca.jpg"
+},
+"kofa": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Korean_Film_Archive_logo.svg/330px-Korean_Film_Archive_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/kofa.png"
+},
+"lumiere": {
+"from": "https://www.institut-lumiere.org/build/images/favicon-static.ico",
+"src": "assets/logos/lumiere.ico"
+},
+"mnc": {
+"from": "https://www.museocinema.it/themes/custom/mnc_theme_rb/favicons/apple-touch-icon.png?ver=2",
+"src": "assets/logos/mnc.png"
+},
+"nfa-cz": {
+"from": "https://www.nfa.cz/apple-touch-icon-nfa.png",
+"src": "assets/logos/nfa-cz.png"
+},
+"nfaj": {
+"from": "https://www.nfaj.go.jp/wp-content/uploads/cropped-logo1-1.png",
+"src": "assets/logos/nfaj.png"
+},
+"nfsa": {
+"from": "https://icons.duckduckgo.com/ip3/www.nfsa.gov.au.ico",
+"src": "assets/logos/nfsa.ico"
+},
+"ngataonga": {
+"from": "https://dhlz08bawgtqj.cloudfront.net/static/46dc39f7/images/apple-touch-icon.png",
+"src": "assets/logos/ngataonga.png"
+},
+"ofm": {
+"from": "https://www.filmmuseum.at/jart/prj3/filmmuseum/resources/images/favicon2/apple-icon-180x180.png",
+"src": "assets/logos/ofm.png"
+},
+"packard": {
+"from": "https://icons.duckduckgo.com/ip3/www.loc.gov.ico",
+"src": "assets/logos/packard.ico"
+},
+"sfi": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Svenska_Filminstitutet_logo.svg/330px-Svenska_Filminstitutet_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/sfi.png"
+},
+"sinematek": {
+"from": "http://www.sinematekindonesia.com/assets/img/favicon.svg",
+"src": "assets/logos/sinematek.svg"
+},
+"suisse": {
+"from": "https://www.cinematheque.ch/themes/custom/cinematheque/dist/favicons/apple-touch-icon.png",
+"src": "assets/logos/suisse.png"
+},
+"tainiothiki": {
+"from": "https://www.tainiothiki.gr/images/logos/favicon.png",
+"src": "assets/logos/tainiothiki.png"
+},
+"unam": {
+"from": "https://icons.duckduckgo.com/ip3/www.filmoteca.unam.mx.ico",
+"src": "assets/logos/unam.png"
+}
+}
