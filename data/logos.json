@@ -64,7 +64,7 @@
 "src": "assets/logos/eye.png"
 },
 "fhf": {
-"from": "https://filmheritagefoundation.co.in/wp-content/themes/filmheritage/assets//img/favicon.png",
+"from": "https://icons.duckduckgo.com/ip3/filmheritagefoundation.co.in.ico",
 "src": "assets/logos/fhf.png"
 },
 "filmmuseum-muc": {
@@ -76,7 +76,7 @@
 "src": "assets/logos/filmoteca-cat.png"
 },
 "filmoteca-es": {
-"from": "https://www.cultura.gob.es/.resources/templating/mcd/img/apple-touch-icon.png",
+"from": "https://icons.duckduckgo.com/ip3/filmotecaespanola.es.ico",
 "src": "assets/logos/filmoteca-es.png"
 },
 "fina": {
@@ -143,6 +143,10 @@
 "from": "https://dhlz08bawgtqj.cloudfront.net/static/46dc39f7/images/apple-touch-icon.png",
 "src": "assets/logos/ngataonga.png"
 },
+"nmic": {
+"from": "https://icons.duckduckgo.com/ip3/nmicindia.com.ico",
+"src": "assets/logos/nmic.png"
+},
 "ofm": {
 "from": "https://www.filmmuseum.at/jart/prj3/filmmuseum/resources/images/favicon2/apple-icon-180x180.png",
 "src": "assets/logos/ofm.png"
@@ -168,7 +172,7 @@
 "src": "assets/logos/tainiothiki.png"
 },
 "unam": {
-"from": "https://icons.duckduckgo.com/ip3/www.filmoteca.unam.mx.ico",
+"from": "https://www.filmoteca.unam.mx/wp-content/uploads/2019/03/cropped-filmoteca-logo-rojo-180x180.png",
 "src": "assets/logos/unam.png"
 }
 }
