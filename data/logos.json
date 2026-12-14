@@ -64,7 +64,7 @@
 "src": "assets/logos/eye.png"
 },
 "fhf": {
-"from": "https://icons.duckduckgo.com/ip3/filmheritagefoundation.co.in.ico",
+"from": "https://filmheritagefoundation.co.in/wp-content/themes/filmheritage/assets//img/favicon.png",
 "src": "assets/logos/fhf.png"
 },
 "filmmuseum-muc": {
@@ -76,7 +76,7 @@
 "src": "assets/logos/filmoteca-cat.png"
 },
 "filmoteca-es": {
-"from": "https://icons.duckduckgo.com/ip3/filmotecaespanola.es.ico",
+"from": "https://www.cultura.gob.es/.resources/templating/mcd/img/apple-touch-icon.png",
 "src": "assets/logos/filmoteca-es.png"
 },
 "fina": {
@@ -106,6 +106,10 @@
 "ina": {
 "from": "https://www.ina.fr/themes/custom/hub/images/favicons/apple-touch-icon-precomposed-180x180.png",
 "src": "assets/logos/ina.png"
+},
+"indiancinema": {
+"from": "https://indiancine.ma/static/png/icon.png",
+"src": "assets/logos/indiancinema.png"
 },
 "jlem": {
 "from": "https://jer-cin.org.il/sites/all/themes/cinemateque/favicon/apple-touch-icon.png",
@@ -155,6 +159,10 @@
 "from": "https://icons.duckduckgo.com/ip3/www.loc.gov.ico",
 "src": "assets/logos/packard.ico"
 },
+"padma": {
+"from": "https://pad.ma/static/png/icon.png",
+"src": "assets/logos/padma.png"
+},
 "sfi": {
 "from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Svenska_Filminstitutet_logo.svg/330px-Svenska_Filminstitutet_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/sfi.png"
@@ -170,6 +178,10 @@
 "tainiothiki": {
 "from": "https://www.tainiothiki.gr/images/logos/favicon.png",
 "src": "assets/logos/tainiothiki.png"
+},
+"tfa": {
+"from": "https://icons.duckduckgo.com/ip3/www.fapot.org.ico",
+"src": "assets/logos/tfa.ico"
 },
 "unam": {
 "from": "https://www.filmoteca.unam.mx/wp-content/uploads/2019/03/cropped-filmoteca-logo-rojo-180x180.png",
