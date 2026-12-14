@@ -52,6 +52,12 @@ A = [
  ('pbarchives', 'Prasar Bharati Archives', 'av', 'New Delhi', 'India', SA, 28.6236, 77.2189, None, None,
   'The archive of All India Radio and Doordarshan: decades of speeches, concerts, plays and broadcasts.',
   [E('Archive broadcasts online', 'online')]),
+ ('padma', 'Pad.ma', 'archive', 'Online', 'India', SA, 21.8, 79.6, 2008, 'https://pad.ma',
+  'Public Access Digital Media Archive: an open online archive of annotated video footage, mostly from South Asia, set up by CAMP (Mumbai), Alternative Law Forum (Bangalore) and 0x2620 (Berlin).',
+  [E('Watch and annotate footage', 'online')]),
+ ('indiancinema', 'Indiancine.ma', 'archive', 'Online', 'India', SA, 23.0, 79.5, 2013, 'https://indiancine.ma',
+  'An open, annotated online archive of Indian cinema from the makers of Pad.ma, launched in Bangalore in 2013 for the cinema centenary: a page for over 60,000 films, and full films to watch once their copyright has run out.',
+  [E('Watch out-of-copyright Indian films and annotate them', 'online')]),
  ('bfa', 'Bangladesh Film Archive', 'archive', 'Dhaka', 'Bangladesh', SA, 23.7781, 90.3792, 1978, None,
   'Bangladesh’s national film archive in Agargaon, collecting the country’s films, posters and books, with a cinema and a film museum.',
   [READ, SHOWS]),
@@ -246,7 +252,12 @@ GOV = {'nfai', 'ftii', 'nmic', 'srfti', 'nandan', 'ksca', 'kca', 'pbarchives', '
        'packard', 'cineteca-mx', 'cinemateca-br', 'ducros', 'cinemateca-cu', 'ouaga', 'nfvsa', 'nfc-ng', 'nfa-ir', 'nfsa', 'acmi'}
 
 # One thing to look out for at each archive.
+# Online-only archives: their map point is just the middle of the country.
+APPROX = {'padma': 'country', 'indiancinema': 'country'}
+
 TREASURE = {
+    'padma': 'Hours of raw, uncut footage from South Asia, searchable by what is said in it.',
+    'indiancinema': 'Every Indian film it knows gets its own page, and old films play in full, with notes anyone can add.',
     'nfai': 'Surviving reels of Raja Harishchandra (1913), the first Indian feature film.',
     'ftii': 'The Wisdom Tree on campus, where students have argued about films for decades.',
     'fhf': 'Old cameras, projectors and lobby cards rescued from closed studios and single screens.',
@@ -290,10 +301,12 @@ def build(out):
     assert not (set(GOV) - set(ids)), set(GOV) - set(ids)
     assert len(ids) == len(set(ids)), 'duplicate id'
     assert not (set(TREASURE) - set(ids)), set(TREASURE) - set(ids)
+    assert not (set(APPROX) - set(ids)), set(APPROX) - set(ids)
     kinds = {'archive', 'cinematheque', 'museum', 'av', 'restoration', 'institute'}
     for r in rows:
         assert r['kind'] in kinds, r['id']
         if r['id'] in TREASURE: r['treasure'] = TREASURE[r['id']]
+        if r['id'] in APPROX: r['approx'] = APPROX[r['id']]
         r['own'] = 'government' if r['id'] in GOV else 'private'
         assert -90 <= r['lat'] <= 90 and -180 <= r['lon'] <= 180, r['id']
         for e in r['events']:
