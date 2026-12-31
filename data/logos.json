@@ -20,12 +20,12 @@
 "src": "assets/logos/bfi.ico"
 },
 "bologna": {
-"from": "https://cinetecadibologna.it/wp-content/uploads/2023/07/Favicon-Cineteca.png",
+"from": "https://icons.duckduckgo.com/ip3/www.cinetecadibologna.it.ico",
 "src": "assets/logos/bologna.png"
 },
 "cf": {
-"from": "https://www.cinematheque.fr/build/assets/favicon-BmATYjTn.ico",
-"src": "assets/logos/cf.ico"
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Cin%C3%A9math%C3%A8que_fran%C3%A7aise_logo.svg/330px-Cin%C3%A9math%C3%A8que_fran%C3%A7aise_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/cf.png"
 },
 "cinemateca-pt": {
 "from": "http://www.cinemateca.pt/favicon.ico",
@@ -64,7 +64,7 @@
 "src": "assets/logos/eye.png"
 },
 "fhf": {
-"from": "https://filmheritagefoundation.co.in/wp-content/themes/filmheritage/assets//img/favicon.png",
+"from": "https://icons.duckduckgo.com/ip3/filmheritagefoundation.co.in.ico",
 "src": "assets/logos/fhf.png"
 },
 "filmmuseum-muc": {
@@ -120,7 +120,7 @@
 "src": "assets/logos/kca.jpg"
 },
 "kofa": {
-"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Korean_Film_Archive_logo.svg/330px-Korean_Film_Archive_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"from": "https://koreafilm.or.kr/apple-touch-icon.png",
 "src": "assets/logos/kofa.png"
 },
 "ksca": {
@@ -136,7 +136,7 @@
 "src": "assets/logos/mnc.png"
 },
 "nfa-cz": {
-"from": "https://www.nfa.cz/apple-touch-icon-nfa.png",
+"from": "https://icons.duckduckgo.com/ip3/nfa.cz.ico",
 "src": "assets/logos/nfa-cz.png"
 },
 "nfaj": {
